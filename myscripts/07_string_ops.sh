@@ -16,3 +16,6 @@ echo "The string after replacement is : $replaced"
 slice=${myVar:0:5}
 echo "The sliced string is: $slice"
 
+slice=${myVar:6:11}
+echo "The string after replacement is : $slice"
+
